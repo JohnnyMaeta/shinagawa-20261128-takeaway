@@ -43,6 +43,8 @@
   .copy button:active{opacity:.85}
   .src{font-size:14px;color:var(--sub)}
   a{color:var(--blue)}
+  .slides{position:relative;width:100%;padding-top:56.25%;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+  .slides iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   footer{border-top:1px solid var(--line);padding:28px 20px 48px;text-align:center;color:var(--sub);font-size:14px}
 </style>
 </head>
@@ -55,6 +57,7 @@
 </header>
 
 <nav>
+  <a href="#slides">スライド</a>
   <a href="#kata">今日の型</a>
   <a href="#mae">前半 Gem・スキル・Notebook</a>
   <a href="#shiji">カスタム指示</a>
@@ -63,6 +66,12 @@
 </nav>
 
 <main>
+
+<section id="slides">
+  <h2>今日のスライド</h2>
+  <div class="slides"><iframe src="https://docs.google.com/presentation/d/1DEzNYNEj4FYGgSUwdyFD3D7ud07c245G0tx1bmr_jwM/embed?start=false&loop=false&delayms=3000" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true" title="品川セミナー スライド"></iframe></div>
+  <p class="src"><a href="https://docs.google.com/presentation/d/1DEzNYNEj4FYGgSUwdyFD3D7ud07c245G0tx1bmr_jwM/edit?usp=sharing" target="_blank" rel="noopener">Googleスライドで開く</a></p>
+</section>
 
 <section id="kata">
   <h2>今日持ち帰ってほしいのは「型」です</h2>
